@@ -1,0 +1,7 @@
+flask
+scikit-learn
+pandas
+numpy
+nltk
+googletrans==4.0.0-rc1
+langdetect
